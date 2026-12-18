@@ -23,6 +23,7 @@ under the MIT License (see https://bencho.dev/licence):
 | `src/components/image-compare/` | https://bencho.dev/blocks/image-compare |
 | `src/components/generate/` | https://bencho.dev/blocks/generate |
 | `src/components/liq-create/` | https://bencho.dev/blocks/liq-create |
+| `src/components/dock/` | https://bencho.dev/blocks/dock |
 
 The huddle and seek stylesheets were written for this playground, not copied.
 

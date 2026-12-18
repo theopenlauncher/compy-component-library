@@ -1,0 +1,15 @@
+/* Compy's stand-ins for the site-wide variables bencho.dev's stylesheet
+   expects. Scoped to the demo wrapper, so Compy's own --ink (a light bone
+   colour for the dark theme) is untouched everywhere else. */
+.dock-demo {
+  --pane: rgb(255 255 255 / 0.9);
+  --ink: #17181a;
+  --on-ink: #ffffff;
+  --pane-edge: rgb(23 24 26 / 0.1);
+  --font-ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* the tip is a dark pill by default; on Compy's dark stage it reads
+     better light, so its two colours are swapped here */
+  --fill-on: #ece8df;
+  --fill-slab: #17181a;
+  padding-top: 44px; /* room for the tip, which sits above the bar */
+}

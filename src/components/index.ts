@@ -24,6 +24,7 @@ import slideConfirm from "./slide-confirm";
 import imageCompare from "./image-compare";
 import generate from "./generate";
 import liqCreate from "./liq-create";
+import dock from "./dock";
 
 export const components: PlaygroundEntry[] = [
   huddle,
@@ -42,6 +43,7 @@ export const components: PlaygroundEntry[] = [
   imageCompare,
   generate,
   liqCreate,
+  dock,
 ];
 
 export const findComponent = (slug: string) => components.find((c) => c.slug === slug);
