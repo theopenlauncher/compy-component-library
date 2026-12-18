@@ -1,0 +1,171 @@
+/* Huddle — stylesheet written for the playground (the original's CSS was not shared). */
+
+.hdl {
+  box-sizing: border-box;
+  padding: 16px 16px 18px;
+  border-radius: 24px;
+  background: #fff;
+  color: #17171a;
+  font: 500 14px/1.3 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.06),
+    0 1px 2px rgb(0 0 0 / 0.04),
+    0 12px 32px -12px rgb(0 0 0 / 0.18);
+}
+
+.hdl-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 20px;
+}
+.hdl-title {
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: -0.01em;
+}
+/* a live dot once you are in */
+.hdl-head::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c9c9cf;
+  transition: background 0.25s, box-shadow 0.25s;
+}
+.hdl[data-live] .hdl-head::before {
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgb(34 197 94 / 0.18);
+}
+
+.hdl-room {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 22px 0 20px;
+  min-height: 78px;
+}
+
+.hdl-person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+.hdl-orb {
+  position: relative;
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 0 0 transparent;
+  transition: box-shadow 0.25s ease, filter 0.25s ease;
+}
+.hdl-orb img,
+.hdl-orb canvas,
+.hdl-orb > :first-child {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* a scrim so the wave reads on any orb */
+.hdl-orb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 0.28);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.hdl-person[data-talking] .hdl-orb {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #22c55e;
+}
+.hdl-person[data-talking] .hdl-orb::after { opacity: 1; }
+
+.hdl-person[data-muted] .hdl-orb { filter: saturate(0.35); }
+
+.hdl-wave {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.hdl-wave i {
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: #fff;
+  transform: scaleY(0.3);
+}
+.hdl-person[data-talking] .hdl-wave { opacity: 1; }
+.hdl-person[data-talking] .hdl-wave i { animation: hdl-wave 0.9s ease-in-out infinite; }
+.hdl-wave i:nth-child(2) { animation-delay: -0.3s !important; }
+.hdl-wave i:nth-child(3) { animation-delay: -0.6s !important; }
+.hdl-wave i:nth-child(4) { animation-delay: -0.15s !important; }
+
+@keyframes hdl-wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.hdl-name {
+  font-size: 12px;
+  color: #6b6b74;
+}
+
+.hdl-keys {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hdl-go {
+  display: inline-grid;
+  place-items: center;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  background: #17171a;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.12s ease;
+}
+.hdl-go:active { transform: scale(0.95); }
+.hdl-go:focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
+.hdl-go[data-in] { background: #fee2e2; color: #dc2626; }
+.hdl-go > span {
+  display: inline-flex;
+  animation: hdl-pop 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.3);
+}
+
+.hdl-mute,
+.hdl-more {
+  width: 40px;
+  padding: 0;
+  background: #f1f1f4;
+  color: #17171a;
+}
+.hdl-mute[data-muted] { background: #17171a; color: #fff; }
+
+@keyframes hdl-pop {
+  from { opacity: 0; transform: scale(0.7); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hdl-person[data-talking] .hdl-wave i { animation: none; transform: scaleY(0.7); }
+  .hdl-go > span { animation: none; }
+}

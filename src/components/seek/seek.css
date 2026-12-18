@@ -1,0 +1,88 @@
+/* Seek — stylesheet written for the playground (the original's CSS was not shared).
+   Everything geometric comes from the custom properties Seek.tsx sets:
+   --w (live width), --shut, --inset, --lens, --say, --lx/--ly, --sek-r, --frame. */
+
+.sek {
+  display: grid;
+  place-items: center;
+  width: var(--frame);
+  height: var(--frameh);
+  max-width: 100%;
+}
+
+.sek-skin {
+  position: relative;
+  box-sizing: border-box;
+  width: var(--w);
+  height: var(--shut);
+  border-radius: var(--sek-r);
+  background: #fff;
+  color: #17171a;
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.08),
+    0 1px 2px rgb(0 0 0 / 0.05),
+    0 8px 24px -10px rgb(0 0 0 / 0.22);
+  overflow: hidden;
+  transform: translate(var(--lx), var(--ly)) scale(1);
+  transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.3, 1), box-shadow 0.2s ease;
+}
+.sek[data-press="true"] .sek-skin {
+  transform: translate(var(--lx), var(--ly)) scale(0.9);
+  transition-duration: 0.09s;
+}
+.sek[data-open="true"] .sek-skin {
+  transform: none;
+}
+.sek-skin:focus-within {
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.1),
+    0 0 0 4px rgb(59 130 246 / 0.18),
+    0 8px 24px -10px rgb(0 0 0 / 0.22);
+}
+.sek[data-flat] .sek-skin { transition: none; }
+
+.sek-lens {
+  position: absolute;
+  top: 50%;
+  left: var(--inset);
+  width: var(--lens);
+  height: var(--lens);
+  margin-top: calc(var(--lens) / -2);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  pointer-events: none;
+  transition: stroke-width 0.15s ease;
+}
+.sek[data-busy="true"] .sek-lens { stroke-width: 2.5; }
+
+.sek-field {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 16px 0 calc(var(--inset) + var(--lens) + 10px);
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  font: 500 15px/1 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  opacity: var(--say);
+  caret-color: #3b82f6;
+}
+.sek-field::placeholder { color: #9a9aa3; }
+
+.sek-hit {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.sek-hit:focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
