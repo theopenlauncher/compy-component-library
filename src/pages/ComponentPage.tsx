@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowCounterClockwise, ArrowLeft, ArrowRight, Check, Copy } from "@phosphor-icons/react";
+import { Check, Copy } from "@phosphor-icons/react";
 import { components, type PlaygroundEntry } from "../components";
 import { Credit } from "./Credit";
 import { spotlight } from "../site/spotlight";
@@ -32,7 +32,7 @@ export function ComponentPage({ entry }: { entry: PlaygroundEntry }) {
   return (
     <motion.main className="detail" variants={stagger(0.08)} initial="hidden" animate="shown">
       <motion.a className="back" href="#/" variants={rise}>
-        <ArrowLeft size={14} weight="bold" aria-hidden="true" /> All components
+        All components
       </motion.a>
 
       <header className="detail-head">
@@ -51,15 +51,6 @@ export function ComponentPage({ entry }: { entry: PlaygroundEntry }) {
           onClick={() => setRun((n) => n + 1)}
           whileTap={{ scale: 0.92 }}
         >
-          <motion.span
-            key={run}
-            initial={{ rotate: 0 }}
-            animate={{ rotate: run ? -360 : 0 }}
-            transition={{ duration: 0.6, ease }}
-            style={{ display: "inline-flex" }}
-          >
-            <ArrowCounterClockwise size={13} weight="bold" aria-hidden="true" />
-          </motion.span>
           Reset
         </motion.button>
         <entry.Component key={run} />
@@ -132,13 +123,13 @@ export function ComponentPage({ entry }: { entry: PlaygroundEntry }) {
         {prev ? (
           <a href={`#/c/${prev.slug}`} onPointerMove={spotlight}>
             <small>Previous</small>
-            <span><ArrowLeft size={14} weight="bold" aria-hidden="true" /> {prev.name}</span>
+            <span>{prev.name}</span>
           </a>
         ) : <span />}
         {next ? (
           <a href={`#/c/${next.slug}`} className="pager-next" onPointerMove={spotlight}>
             <small>Next</small>
-            <span>{next.name} <ArrowRight size={14} weight="bold" aria-hidden="true" /></span>
+            <span>{next.name}</span>
           </a>
         ) : <span />}
       </motion.nav>

@@ -1,6 +1,5 @@
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight } from "@phosphor-icons/react";
 import { components, type PlaygroundEntry } from "../components";
 import { Seek } from "../components/seek/Seek";
 import { Credit } from "./Credit";
@@ -94,7 +93,7 @@ export function Landing() {
                 <div className="row-foot">
                   <Credit author={c.author} />
                   <a className="open" href={`#/c/${c.slug}`}>
-                    Open <ArrowRight size={14} weight="bold" aria-hidden="true" />
+                    Open
                   </a>
                 </div>
               </div>
