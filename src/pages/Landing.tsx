@@ -97,7 +97,7 @@ export function Landing() {
                   </a>
                 </div>
               </div>
-              <div className="stage">
+              <div className="stage" data-no-ripple>
                 <c.Component />
               </div>
             </motion.li>

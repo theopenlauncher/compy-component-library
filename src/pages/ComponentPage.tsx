@@ -44,7 +44,7 @@ export function ComponentPage({ entry }: { entry: PlaygroundEntry }) {
         <motion.div variants={rise}><Credit author={entry.author} /></motion.div>
       </header>
 
-      <motion.div className="stage stage-big" variants={rise} onPointerMove={spotlight}>
+      <motion.div className="stage stage-big" data-no-ripple variants={rise} onPointerMove={spotlight}>
         <motion.button
           className="replay"
           type="button"

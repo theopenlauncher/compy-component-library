@@ -180,6 +180,8 @@ export function DotField() {
     };
     const leave = () => { aim.on = 0; wake(); };
     const down = (e: PointerEvent) => {
+      // Clicks on a live component belong to the component, not the background.
+      if ((e.target as Element | null)?.closest?.("[data-no-ripple]")) return;
       ripples.push({ x: e.clientX, y: e.clientY, t0: performance.now() });
       if (ripples.length > 4) ripples.shift();
       wake();
