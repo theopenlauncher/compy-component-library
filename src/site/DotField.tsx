@@ -17,9 +17,9 @@ const BASE_R = 0.7;      // resting dot radius
 const REACH = 160;       // pointer influence radius
 const PUSH = 9;          // max displacement away from the pointer
 const GROW = 1.1;        // extra radius at the centre
-const RIPPLE_SPEED = 0.9;   // px per ms
-const RIPPLE_LIFE = 1100;   // ms
-const RIPPLE_WIDTH = 70;    // px
+const RIPPLE_SPEED = 0.55;  // px per ms
+const RIPPLE_LIFE = 750;    // ms  (reaches ~410px)
+const RIPPLE_WIDTH = 40;    // px
 
 /* resting dot colour and the accent the dots warm toward (sage) */
 const REST = [236, 232, 223] as const;
@@ -101,8 +101,8 @@ export function DotField() {
             if (band > 0) {
               const f = band * band * r.fade;
               t = Math.max(t, f * 0.9);
-              dx += (vx / (d || 1)) * f * 7;
-              dy += (vy / (d || 1)) * f * 7;
+              dx += (vx / (d || 1)) * f * 5;
+              dy += (vy / (d || 1)) * f * 5;
             }
           }
 
