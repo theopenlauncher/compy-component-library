@@ -11,11 +11,13 @@ import type { PlaygroundEntry } from "./types";
 import huddle from "./huddle";
 import seek from "./seek";
 import stackedBars from "./stacked-bars";
+import like from "./like";
 
 export const components: PlaygroundEntry[] = [
   huddle,
   seek,
   stackedBars,
+  like,
 ];
 
 export const findComponent = (slug: string) => components.find((c) => c.slug === slug);
