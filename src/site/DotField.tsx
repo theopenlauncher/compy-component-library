@@ -13,10 +13,10 @@ import { useEffect, useRef } from "react";
    nothing. */
 
 const GAP = 24;          // grid spacing, css px
-const BASE_R = 1.05;     // resting dot radius
+const BASE_R = 0.7;      // resting dot radius
 const REACH = 160;       // pointer influence radius
 const PUSH = 9;          // max displacement away from the pointer
-const GROW = 1.7;        // extra radius at the centre
+const GROW = 1.1;        // extra radius at the centre
 const RIPPLE_SPEED = 0.9;   // px per ms
 const RIPPLE_LIFE = 1100;   // ms
 const RIPPLE_WIDTH = 70;    // px
