@@ -8,7 +8,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-15-0055ff?logo=framer&logoColor=white)](https://motion.dev)
-[![Components](https://img.shields.io/badge/components-4-7f8f6a)](#catalogue)
+[![Components](https://img.shields.io/badge/components-16-7f8f6a)](#catalogue)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-22c55e)](#contributing)
 
 </div>
@@ -32,6 +32,18 @@ Compy is a hand-picked collection of interactive React components worth keeping.
 | 02 | **Seek** — a search icon that becomes a search field; one object whose width is the state | Inputs | `search` `spring` `magnetic` `input` | [bencho.dev](https://bencho.dev) |
 | 03 | **Stacked Bars** — a stacked bar chart you scrub along; a ring hugs the column and a tooltip glides beside it | Data | `chart` `tooltip` `spring` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/stacked-bars) |
 | 04 | **Like** — a like button whose heart blooms into confetti while the count rolls like an odometer | Buttons | `button` `confetti` `counter` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/like) |
+| 05 | **Slingshot** — an elastic socket you pull back and let go; the ball arcs and bounces round the card | Playful | `physics` `drag` `spring` `game` | [bencho.dev](https://bencho.dev/blocks/slingshot) |
+| 06 | **Context Meter** — a model's context window as a field of dots, one per thousand tokens, with a compact that ripples | Data | `ai` `meter` `dots` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/context-meter) |
+| 07 | **Toast Stack** — three stacked toasts that fan out into a list on hover and refill when you dismiss one | Feedback | `toast` `notification` `spring` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/toast-stack) |
+| 08 | **Emoji Reactions** — a message that turns into an emoji picker; your pick flies to its chip and the count rolls up | Social | `emoji` `reactions` `picker` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/emoji-reactions) |
+| 09 | **Voice Note** — hold to record, slide left to bin it, then play and scrub through its bars | Inputs | `audio` `hold` `scrub` `gesture` | [bencho.dev](https://bencho.dev/blocks/voice-note) |
+| 10 | **Signature Pad** — ink that thins with speed, folds into a Signed pill, and rewinds on Clear | Inputs | `signature` `drawing` `svg` `form` | [bencho.dev](https://bencho.dev/blocks/signature) |
+| 11 | **Asset Swap** — a two-slab token swap whose arrow keeps turning and whose slab grows into the coin picker | Finance | `swap` `crypto` `picker` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/asset-swap) |
+| 12 | **One-Time Code** — code cells that fuse into one capsule on a right code and shiver empty on a wrong one | Inputs | `otp` `input` `goo` `verification` | [bencho.dev](https://bencho.dev/blocks/one-time-code) |
+| 13 | **Slide to Confirm** — a handle you drag across a track that finishes on its own and unfurls into a check | Buttons | `slider` `confirm` `drag` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/slide-confirm) |
+| 14 | **Image Compare** — a before/after slider whose line bends like jelly when you swing it | Media | `before-after` `slider` `spring` `image` | [bencho.dev](https://bencho.dev/blocks/image-compare) |
+| 15 | **Generate** — a picture that forms like a generated image — shapes, then form, then grain | Media | `ai` `image` `svg-filter` `loading` | [bencho.dev](https://bencho.dev/blocks/generate) |
+| 16 | **Create Menu** — a Create pill that melts open into a menu on a gooey metaball filter | Navigation | `menu` `goo` `metaball` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/liq-create) |
 
 > Seek also powers the search box on the landing page.
 
@@ -76,6 +88,7 @@ src/
 ├── components/
 │   ├── index.ts            # The index — every component, in list order
 │   ├── types.ts            # The PlaygroundEntry type
+│   ├── LICENSE-bencho.md   # MIT notice for the bencho.dev blocks
 │   ├── huddle/
 │   │   ├── Huddle.tsx      # Component
 │   │   ├── huddle.css      # Styles
@@ -88,9 +101,60 @@ src/
 │   │   ├── StackedBars.tsx
 │   │   ├── StackedBars.css
 │   │   └── index.ts
-│   └── like/
-│       ├── Like.tsx
-│       ├── Like.css
+│   ├── like/
+│   │   ├── Like.tsx
+│   │   ├── Like.css
+│   │   └── index.ts
+│   ├── slingshot/
+│   │   ├── Slingshot.tsx
+│   │   ├── Slingshot.css
+│   │   └── index.ts
+│   ├── context-meter/
+│   │   ├── ContextMeter.tsx
+│   │   ├── ContextMeter.css
+│   │   └── index.ts
+│   ├── toast-stack/
+│   │   ├── ToastStack.tsx
+│   │   ├── ToastStack.css
+│   │   └── index.ts
+│   ├── emoji-reactions/
+│   │   ├── Reactions.tsx
+│   │   ├── Reactions.css
+│   │   └── index.ts
+│   ├── voice-note/
+│   │   ├── VoiceNote.tsx
+│   │   ├── VoiceNote.css
+│   │   └── index.ts
+│   ├── signature/
+│   │   ├── Signature.tsx
+│   │   ├── Signature.css
+│   │   └── index.ts
+│   ├── asset-swap/
+│   │   ├── Swap.tsx
+│   │   ├── Swap.css
+│   │   └── index.ts
+│   ├── one-time-code/
+│   │   ├── Otp.tsx
+│   │   ├── Otp.css
+│   │   └── index.ts
+│   ├── slide-confirm/
+│   │   ├── SlideConfirm.tsx
+│   │   ├── SlideConfirm.css
+│   │   └── index.ts
+│   ├── image-compare/
+│   │   ├── Compare.tsx
+│   │   ├── Compare.css
+│   │   ├── before.svg
+│   │   ├── after.svg
+│   │   └── index.ts
+│   ├── generate/
+│   │   ├── Generate.tsx
+│   │   ├── Generate.css
+│   │   ├── flower.svg
+│   │   └── index.ts
+│   └── liq-create/
+│       ├── Create.tsx
+│       ├── Create.css
 │       └── index.ts
 ├── pages/
 │   ├── Landing.tsx         # Hero, search, list
@@ -147,5 +211,19 @@ Every component in Compy belongs to the person credited on it. This project only
 | Seek      | [bencho.dev](https://bencho.dev) |
 | Stacked Bars | [bencho.dev](https://bencho.dev/blocks/stacked-bars) |
 | Like      | [bencho.dev](https://bencho.dev/blocks/like) |
+| Slingshot | [bencho.dev](https://bencho.dev/blocks/slingshot) |
+| Context Meter | [bencho.dev](https://bencho.dev/blocks/context-meter) |
+| Toast Stack | [bencho.dev](https://bencho.dev/blocks/toast-stack) |
+| Emoji Reactions | [bencho.dev](https://bencho.dev/blocks/emoji-reactions) |
+| Voice Note | [bencho.dev](https://bencho.dev/blocks/voice-note) |
+| Signature Pad | [bencho.dev](https://bencho.dev/blocks/signature) |
+| Asset Swap | [bencho.dev](https://bencho.dev/blocks/asset-swap) |
+| One-Time Code | [bencho.dev](https://bencho.dev/blocks/one-time-code) |
+| Slide to Confirm | [bencho.dev](https://bencho.dev/blocks/slide-confirm) |
+| Image Compare | [bencho.dev](https://bencho.dev/blocks/image-compare) |
+| Generate | [bencho.dev](https://bencho.dev/blocks/generate) |
+| Create Menu | [bencho.dev](https://bencho.dev/blocks/liq-create) |
+
+The bencho.dev components are free bencho.dev blocks, MIT licensed — © 2026 Lorenzo Cabra. The full notice is in [`src/components/LICENSE-bencho.md`](src/components/LICENSE-bencho.md).
 
 Gradient avatars by [@outpacelabs/avatars](https://avatars.outpacestudios.com) · Icons by [Phosphor](https://phosphoricons.com).

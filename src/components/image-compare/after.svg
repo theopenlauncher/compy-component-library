@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 270 360">
+  <!-- A neutral landscape drawn for the playground (the "after"). -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6b98a"/>
+      <stop offset="0.55" stop-color="#f9dcb8"/>
+      <stop offset="1" stop-color="#cfe3e6"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fa3b4"/>
+      <stop offset="1" stop-color="#2f5d6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="360" fill="url(#sky)"/>
+  <circle cx="186" cy="112" r="30" fill="#fff3d6"/>
+  <path d="M0 210 L58 128 L96 170 L148 92 L206 176 L238 146 L270 182 L270 250 L0 250 Z" fill="#8a7fa6"/>
+  <path d="M148 92 L166 118 L156 116 L148 126 L138 114 L130 118 Z" fill="#f4f1f7"/>
+  <path d="M0 236 L44 196 L92 222 L140 184 L196 226 L238 204 L270 224 L270 262 L0 262 Z" fill="#4f7a5b"/>
+  <rect y="256" width="270" height="104" fill="url(#lake)"/>
+  <path d="M30 290 H110 M150 306 H240 M60 326 H130" stroke="#bfe0ea" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+</svg>

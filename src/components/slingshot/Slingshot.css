@@ -1,0 +1,43 @@
+/* Original stylesheet by bencho.dev — https://bencho.dev/blocks/slingshot
+   Copyright (c) 2026 Lorenzo Cabra. MIT License — see LICENSE-bencho.md.
+   Playground change: fallbacks for the original site's global
+   variables (--font-ui, --ink); --ink becomes a literal
+   dark ink because the playground's own --ink is a light colour.
+   Also: the block has no frame of its own — on bencho.dev it sits on
+   the site's white card — so .sls gets that card (background and
+   corner) here, or the dark ball would vanish on the playground's
+   dark stage. */
+/* ══ Slingshot ════════════════════════════════════════════
+   lab/Slingshot.tsx. No frame: the band and the ball in the middle of
+   the card. The ball, the band and the aim are written by the component */
+.sls {
+  position: relative;
+  color: var(--fill-on, #17181a);
+  background: var(--fill-slab, #ffffff);
+  border-radius: 20px;
+  font-family: var(--font-ui, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;}
+
+.sls-svg { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+/* the socket, and the band it becomes: one wash, hugging the ball */
+.sls-band { fill: color-mix(in srgb, var(--fill-on, #17181a) 10%, transparent); }
+
+/* the sparks: the block's own ink; each carries its own fade */
+.sls-dust line { stroke: var(--fill-on, #17181a); stroke-linecap: round; }
+
+.sls-ball {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  background: var(--fill-on, #17181a);
+  color: var(--fill-slab, #fff);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  transition: opacity 160ms ease;}
+
+.sls-arrow { display: block; }

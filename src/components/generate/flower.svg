@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 270 360">
+  <!-- A neutral flower drawn for the playground. -->
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#f3efe6"/>
+      <stop offset="1" stop-color="#d9d2c2"/>
+    </radialGradient>
+    <radialGradient id="petal" cx="0.5" cy="0.9" r="0.9">
+      <stop offset="0" stop-color="#c2410c"/>
+      <stop offset="1" stop-color="#f59e6b"/>
+    </radialGradient>
+  </defs>
+  <rect width="270" height="360" fill="url(#bg)"/>
+  <path d="M135 200 C130 250 140 300 132 360" stroke="#4d6b3c" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M134 290 C110 270 84 272 70 286 C92 298 116 300 134 290 Z" fill="#5f8249"/>
+  <path d="M136 260 C160 236 190 238 204 252 C180 266 156 268 136 260 Z" fill="#5f8249"/>
+  <g transform="translate(135 150)">
+    <g fill="url(#petal)">
+      <ellipse rx="22" ry="52" transform="rotate(0) translate(0 -40)"/>
+      <ellipse rx="22" ry="52" transform="rotate(45) translate(0 -40)"/>
+      <ellipse rx="22" ry="52" transform="rotate(90) translate(0 -40)"/>
+      <ellipse rx="22" ry="52" transform="rotate(135) translate(0 -40)"/>
+      <ellipse rx="22" ry="52" transform="rotate(180) translate(0 -40)"/>
+      <ellipse rx="22" ry="52" transform="rotate(225) translate(0 -40)"/>
+      <ellipse rx="22" ry="52" transform="rotate(270) translate(0 -40)"/>
+      <ellipse rx="22" ry="52" transform="rotate(315) translate(0 -40)"/>
+    </g>
+    <circle r="26" fill="#5b3a1a"/>
+    <circle r="16" fill="#7a4f22"/>
+  </g>
+</svg>

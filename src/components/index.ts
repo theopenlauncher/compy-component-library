@@ -12,12 +12,36 @@ import huddle from "./huddle";
 import seek from "./seek";
 import stackedBars from "./stacked-bars";
 import like from "./like";
+import slingshot from "./slingshot";
+import contextMeter from "./context-meter";
+import toastStack from "./toast-stack";
+import emojiReactions from "./emoji-reactions";
+import voiceNote from "./voice-note";
+import signature from "./signature";
+import assetSwap from "./asset-swap";
+import oneTimeCode from "./one-time-code";
+import slideConfirm from "./slide-confirm";
+import imageCompare from "./image-compare";
+import generate from "./generate";
+import liqCreate from "./liq-create";
 
 export const components: PlaygroundEntry[] = [
   huddle,
   seek,
   stackedBars,
   like,
+  slingshot,
+  contextMeter,
+  toastStack,
+  emojiReactions,
+  voiceNote,
+  signature,
+  assetSwap,
+  oneTimeCode,
+  slideConfirm,
+  imageCompare,
+  generate,
+  liqCreate,
 ];
 
 export const findComponent = (slug: string) => components.find((c) => c.slug === slug);
