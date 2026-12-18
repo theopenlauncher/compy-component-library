@@ -8,7 +8,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-15-0055ff?logo=framer&logoColor=white)](https://motion.dev)
-[![Components](https://img.shields.io/badge/components-3-7f8f6a)](#catalogue)
+[![Components](https://img.shields.io/badge/components-4-7f8f6a)](#catalogue)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-22c55e)](#contributing)
 
 </div>
@@ -31,6 +31,7 @@ Compy is a hand-picked collection of interactive React components worth keeping.
 | 01 | **Huddle** — a voice room where people pop in, the row makes room, and a wave plays on whoever is talking | Social | `voice` `avatars` `layout animation` `framer-motion` | [bencho.dev](https://bencho.dev) |
 | 02 | **Seek** — a search icon that becomes a search field; one object whose width is the state | Inputs | `search` `spring` `magnetic` `input` | [bencho.dev](https://bencho.dev) |
 | 03 | **Stacked Bars** — a stacked bar chart you scrub along; a ring hugs the column and a tooltip glides beside it | Data | `chart` `tooltip` `spring` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/stacked-bars) |
+| 04 | **Like** — a like button whose heart blooms into confetti while the count rolls like an odometer | Buttons | `button` `confetti` `counter` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/like) |
 
 > Seek also powers the search box on the landing page.
 
@@ -83,9 +84,13 @@ src/
 │   │   ├── Seek.tsx
 │   │   ├── seek.css
 │   │   └── index.tsx
-│   └── stacked-bars/
-│       ├── StackedBars.tsx
-│       ├── StackedBars.css
+│   ├── stacked-bars/
+│   │   ├── StackedBars.tsx
+│   │   ├── StackedBars.css
+│   │   └── index.ts
+│   └── like/
+│       ├── Like.tsx
+│       ├── Like.css
 │       └── index.ts
 ├── pages/
 │   ├── Landing.tsx         # Hero, search, list
@@ -141,5 +146,6 @@ Every component in Compy belongs to the person credited on it. This project only
 | Huddle    | [bencho.dev](https://bencho.dev) |
 | Seek      | [bencho.dev](https://bencho.dev) |
 | Stacked Bars | [bencho.dev](https://bencho.dev/blocks/stacked-bars) |
+| Like      | [bencho.dev](https://bencho.dev/blocks/like) |
 
 Gradient avatars by [@outpacelabs/avatars](https://avatars.outpacestudios.com) · Icons by [Phosphor](https://phosphoricons.com).
