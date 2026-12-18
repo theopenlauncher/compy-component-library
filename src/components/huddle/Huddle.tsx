@@ -4,7 +4,7 @@ import { DotsThree, Microphone, MicrophoneSlash } from "@phosphor-icons/react";
 import { AnimatePresence, motion } from "framer-motion";
 import "./huddle.css";
 
-/* Original component by bencho.dev — https://bencho.dev
+/* Original component by bencho.dev — https://bencho.dev · Copyright (c) 2026 Lorenzo Cabra · MIT licence (see THIRD_PARTY_NOTICES.md)
    Playground changes: the stylesheet (huddle.css) is written for this
    playground, and the room's members use gradient orbs with their own hue
    instead of the original's /crowd/*.jpg photos. Drop photos into

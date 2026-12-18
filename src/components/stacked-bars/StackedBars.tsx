@@ -2,7 +2,7 @@ import { type CSSProperties, useEffect, useMemo, useRef, useState } from "react"
 import { animate, motion, useMotionValue } from "framer-motion";
 import "./StackedBars.css";
 
-/* Original component by bencho.dev — https://bencho.dev/blocks/stacked-bars
+/* Original component by bencho.dev — https://bencho.dev/blocks/stacked-bars · Copyright (c) 2026 Lorenzo Cabra · MIT licence (see THIRD_PARTY_NOTICES.md)
    Included unchanged apart from this note and the stylesheet import. */
 
 /* ══ Stacked bars ═════════════════════════════════════════

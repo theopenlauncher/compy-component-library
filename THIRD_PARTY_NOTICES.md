@@ -1,8 +1,32 @@
-# bencho.dev blocks — licence
+# Third-party notices
 
-The components in this folder credited to [bencho.dev](https://bencho.dev) are
-free bencho.dev blocks, which bencho.dev releases under the MIT License
-(see https://bencho.dev/licence). Their notice, as published there:
+## bencho.dev blocks
+
+These components are free blocks from [bencho.dev](https://bencho.dev), released
+under the MIT License (see https://bencho.dev/licence):
+
+| Folder | Original |
+|--------|----------|
+| `src/components/huddle/` | https://bencho.dev |
+| `src/components/seek/` | https://bencho.dev |
+| `src/components/stacked-bars/` | https://bencho.dev/blocks/stacked-bars |
+| `src/components/like/` | https://bencho.dev/blocks/like |
+| `src/components/slingshot/` | https://bencho.dev/blocks/slingshot |
+| `src/components/context-meter/` | https://bencho.dev/blocks/context-meter |
+| `src/components/toast-stack/` | https://bencho.dev/blocks/toast-stack |
+| `src/components/emoji-reactions/` | https://bencho.dev/blocks/emoji-reactions |
+| `src/components/voice-note/` | https://bencho.dev/blocks/voice-note |
+| `src/components/signature/` | https://bencho.dev/blocks/signature |
+| `src/components/asset-swap/` | https://bencho.dev/blocks/asset-swap |
+| `src/components/one-time-code/` | https://bencho.dev/blocks/one-time-code |
+| `src/components/slide-confirm/` | https://bencho.dev/blocks/slide-confirm |
+| `src/components/image-compare/` | https://bencho.dev/blocks/image-compare |
+| `src/components/generate/` | https://bencho.dev/blocks/generate |
+| `src/components/liq-create/` | https://bencho.dev/blocks/liq-create |
+
+The huddle and seek stylesheets were written for this playground, not copied.
+
+Their notice, as published on that page:
 
 ---
 
@@ -32,5 +56,5 @@ SOFTWARE.
 
 “Bencho” and its mark belong to bencho.dev and are not covered by this licence.
 The photographs bencho.dev uses inside some blocks are licensed to its site only
-and are not included here; the drawings in `image-compare/` and `generate/` were
+and are not included here; the drawings in `src/components/image-compare/` and `src/components/generate/` were
 made for this playground.

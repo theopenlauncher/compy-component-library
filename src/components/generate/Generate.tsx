@@ -1,5 +1,4 @@
-/* Original component by bencho.dev — https://bencho.dev/blocks/generate
-   Copyright (c) 2026 Lorenzo Cabra. MIT License — see LICENSE-bencho.md.
+/* Original component by bencho.dev — https://bencho.dev/blocks/generate · Copyright (c) 2026 Lorenzo Cabra · MIT licence (see THIRD_PARTY_NOTICES.md)
    Playground change: fallbacks for the original site's global
    variables (--font-ui, --pane-edge).
    FLOWER, left empty by bencho.dev, points at a neutral flower drawing

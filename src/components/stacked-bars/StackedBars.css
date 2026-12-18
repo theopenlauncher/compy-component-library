@@ -1,5 +1,6 @@
 /* ══ Stacked bars (lab/StackedBars.tsx) ═══ */
-/* Original stylesheet by bencho.dev. Playground change: a system-font
+/* Original component by bencho.dev — https://bencho.dev/blocks/stacked-bars · Copyright (c) 2026 Lorenzo Cabra · MIT licence (see THIRD_PARTY_NOTICES.md)
+   Playground change: a system-font
    fallback for --font-ui, which the original site defines globally. */
 .stb {
   --stb-c1: color-mix(in srgb, var(--fill-on, #17181a) 100%, var(--fill-slab, #ffffff));

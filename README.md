@@ -8,7 +8,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-15-0055ff?logo=framer&logoColor=white)](https://motion.dev)
-[![Components](https://img.shields.io/badge/components-16-7f8f6a)](#catalogue)
+[![Components](https://img.shields.io/badge/components-17-7f8f6a)](#catalogue)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-22c55e)](#contributing)
 
 </div>
@@ -44,6 +44,7 @@ Compy is a hand-picked collection of interactive React components worth keeping.
 | 14 | **Image Compare** — a before/after slider whose line bends like jelly when you swing it | Media | `before-after` `slider` `spring` `image` | [bencho.dev](https://bencho.dev/blocks/image-compare) |
 | 15 | **Generate** — a picture that forms like a generated image — shapes, then form, then grain | Media | `ai` `image` `svg-filter` `loading` | [bencho.dev](https://bencho.dev/blocks/generate) |
 | 16 | **Create Menu** — a Create pill that melts open into a menu on a gooey metaball filter | Navigation | `menu` `goo` `metaball` `framer-motion` | [bencho.dev](https://bencho.dev/blocks/liq-create) |
+| 17 | **Dock** — a magnifying dock whose icons swell on a curve around the pointer while one label glides above | Navigation | `dock` `magnify` `tooltip` `lucide` | [bencho.dev](https://bencho.dev/blocks/dock) |
 
 > Seek also powers the search box on the landing page.
 
@@ -88,7 +89,6 @@ src/
 ├── components/
 │   ├── index.ts            # The index — every component, in list order
 │   ├── types.ts            # The PlaygroundEntry type
-│   ├── LICENSE-bencho.md   # MIT notice for the bencho.dev blocks
 │   ├── huddle/
 │   │   ├── Huddle.tsx      # Component
 │   │   ├── huddle.css      # Styles
@@ -152,10 +152,15 @@ src/
 │   │   ├── Generate.css
 │   │   ├── flower.svg
 │   │   └── index.ts
-│   └── liq-create/
-│       ├── Create.tsx
-│       ├── Create.css
-│       └── index.ts
+│   ├── liq-create/
+│   │   ├── Create.tsx
+│   │   ├── Create.css
+│   │   └── index.ts
+│   └── dock/
+│       ├── GlassDock.tsx
+│       ├── GlassDock.css   # dock rules only, from the original stylesheet
+│       ├── dock-theme.css  # Compy stand-ins for bencho's site variables
+│       └── index.tsx
 ├── pages/
 │   ├── Landing.tsx         # Hero, search, list
 │   ├── ComponentPage.tsx   # Stage, credits, install, source
@@ -223,7 +228,8 @@ Every component in Compy belongs to the person credited on it. This project only
 | Image Compare | [bencho.dev](https://bencho.dev/blocks/image-compare) |
 | Generate | [bencho.dev](https://bencho.dev/blocks/generate) |
 | Create Menu | [bencho.dev](https://bencho.dev/blocks/liq-create) |
+| Dock | [bencho.dev](https://bencho.dev/blocks/dock) |
 
-The bencho.dev components are free bencho.dev blocks, MIT licensed — © 2026 Lorenzo Cabra. The full notice is in [`src/components/LICENSE-bencho.md`](src/components/LICENSE-bencho.md).
+The bencho.dev components are free bencho.dev blocks, MIT licensed — © 2026 Lorenzo Cabra. The full notice and the list of bencho.dev blocks are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Gradient avatars by [@outpacelabs/avatars](https://avatars.outpacestudios.com) · Icons by [Phosphor](https://phosphoricons.com).

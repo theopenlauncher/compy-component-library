@@ -1,4 +1,4 @@
-/* Original component by bencho.dev — https://bencho.dev/blocks/like
+/* Original component by bencho.dev — https://bencho.dev/blocks/like · Copyright (c) 2026 Lorenzo Cabra · MIT licence (see THIRD_PARTY_NOTICES.md)
    Playground change: the Ink colour's fallback is a literal dark ink
    instead of the original site's global --ink. */
 import { useState } from "react";

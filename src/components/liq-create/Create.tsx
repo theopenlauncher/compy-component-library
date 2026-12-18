@@ -1,5 +1,4 @@
-/* Original component by bencho.dev — https://bencho.dev/blocks/liq-create
-   Copyright (c) 2026 Lorenzo Cabra. MIT License — see LICENSE-bencho.md.
+/* Original component by bencho.dev — https://bencho.dev/blocks/liq-create · Copyright (c) 2026 Lorenzo Cabra · MIT licence (see THIRD_PARTY_NOTICES.md)
    Playground change: fallbacks for the original site's global
    variables (--font-ui, --pane-edge, --ink, --ink-rgb, --board); --ink becomes a literal
    dark ink because the playground's own --ink is a light colour. */

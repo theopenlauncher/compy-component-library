@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./seek.css";
 
-/* Original component by bencho.dev — https://bencho.dev
+/* Original component by bencho.dev — https://bencho.dev · Copyright (c) 2026 Lorenzo Cabra · MIT licence (see THIRD_PARTY_NOTICES.md)
    Playground changes: the stylesheet (seek.css) is written for this
    playground, and two optional props were added so the playground can use
    it as its real search box — `onValueChange` (fires on every edit) and
