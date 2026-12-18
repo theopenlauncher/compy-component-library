@@ -8,7 +8,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-15-0055ff?logo=framer&logoColor=white)](https://motion.dev)
-[![Components](https://img.shields.io/badge/components-2-ff6a3d)](#catalogue)
+[![Components](https://img.shields.io/badge/components-2-7f8f6a)](#catalogue)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-22c55e)](#contributing)
 
 </div>
@@ -35,12 +35,15 @@ Compy is a hand-picked collection of interactive React components worth keeping.
 
 ## Features
 
+- **Natural dark theme** — warm charcoal ground, bone text, and a sage accent; components sit on their own lit stage
+- **Interactive dotted background** — a single canvas whose dots swell, brighten and lean away from the cursor, with a ripple on click
+- **Motion throughout** — staggered entrances, cursor-following spotlights on cards, animated search filtering, and page transitions (Framer Motion)
 - **Landing page** with a numbered list of live previews
 - **Search** across names, descriptions, categories, tags, and authors
 - **Component pages** with a large interactive stage, reset, install command, tabbed source viewer, and previous/next navigation
 - **A single index** (`src/components/index.ts`) that drives the list
 - **Zero router dependency** — lightweight hash routing (`#/c/<slug>`)
-- **Respects `prefers-reduced-motion`**
+- **Respects `prefers-reduced-motion`** — the dot field goes static and animations are reduced
 
 ## Getting started
 
@@ -83,6 +86,10 @@ src/
 │   ├── Landing.tsx         # Hero, search, list
 │   ├── ComponentPage.tsx   # Stage, credits, install, source
 │   └── Credit.tsx          # Author credit link
+├── site/
+│   ├── DotField.tsx        # Cursor-reactive dotted background
+│   ├── motion.ts           # Shared motion presets
+│   └── spotlight.ts        # Cursor spotlight helper
 ├── App.tsx                 # Shell and routing
 ├── useHashRoute.ts
 └── styles.css              # Site styles
